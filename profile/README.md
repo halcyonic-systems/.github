@@ -20,6 +20,7 @@ Claims are machine-checked where they can be, and labeled as prose where they ca
 |---|---|
 | [`bert`](https://github.com/halcyonic-systems/bert) | The systems scientist's toolkit. Bounded Entity Reasoning Toolkit, at [bert.systems](https://bert.systems) |
 | [`session-starter-kit`](https://github.com/halcyonic-systems/session-starter-kit) | A tiny generic starter for running your work through Claude Code |
+| [`brand`](https://github.com/halcyonic-systems/brand) | The Halcyonic Frost visual identity: palette, type, and the kingfisher mark |
 
 ### Simulations and experiments
 
